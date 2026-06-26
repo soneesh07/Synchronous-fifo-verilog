@@ -1,0 +1,27 @@
+# Simulation executables
+*_sim
+*.out
+*.exe
+
+# Waveform files
+*.vcd
+
+# GTKWave save files
+*.gtkw
+*.sav
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Backup files
+*~
